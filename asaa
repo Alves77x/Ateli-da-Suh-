@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cetim Sublime | Elegância que se sente</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --cor-primaria:#c89b7b;
+  --cor-secundaria:#1c1c1c;
+  --cor-fundo:#f7f5f2;
+  --cor-texto:#333;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Montserrat', sans-serif;
+  background:var(--cor-fundo);
+  color:var(--cor-texto);
+  line-height:1.6;
+}
+
+header{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+  url("https://images.unsplash.com/photo-1522337360788-8b13dee7a37e") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+}
+
+header h1{
+  font-family:'Playfair Display', serif;
+  font-size:3.5rem;
+}
+
+header p{
+  margin-top:20px;
+  font-size:1.2rem;
+}
+
+header a{
+  display:inline-block;
+  margin-top:30px;
+  padding:15px 35px;
+  background:var(--cor-primaria);
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+  border-radius:30px;
+  transition:0.3s;
+}
+
+header a:hover{
+  background:#b48766;
+}
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#fff;
+  padding:15px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  z-index:1000;
+}
+
+nav h2{
+  font-family:'Playfair Display', serif;
+  color:var(--cor-primaria);
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--cor-secundaria);
+  font-weight:500;
+}
+
+section{
+  padding:100px 60px;
+}
+
+.titulo{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.titulo h2{
+  font-family:'Playfair Display', serif;
+  font-size:2.5rem;
+  color:var(--cor-secundaria);
+}
+
+.valores{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:40px;
+}
+
+.valor{
+  background:#fff;
+  padding:40px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.valor h3{
+  color:var(--cor-primaria);
+  margin-bottom:15px;
+}
+
+.produtos{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+
+.produto{
+  background:#fff;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+.produto:hover{
+  transform:translateY(-10px);
+}
+
+.produto img{
+  width:100%;
+  height:350px;
+  object-fit:cover;
+}
+
+.produto .info{
+  padding:25px;
+}
+
+.produto h3{
+  font-family:'Playfair Display', serif;
+  margin-bottom:10px;
+}
+
+.produto span{
+  color:var(--cor-primaria);
+  font-weight:700;
+}
+
+.sobre{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+
+.sobre img{
+  width:100%;
+  border-radius:20px;
+}
+
+footer{
+  background:var(--cor-secundaria);
+  color:#fff;
+  padding:50px;
+  text-align:center;
+}
+
+footer p{
+  opacity:0.7;
+}
+
+@media(max-width:900px){
+  .sobre{
+    grid-template-columns:1fr;
+  }
+  header h1{
+    font-size:2.5rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Cetim Sublime</h2>
+  <ul>
+    <li><a href="#valores">Valores</a></li>
+    <li><a href="#produtos">Produtos</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+  </ul>
+</nav>
+
+<header>
+  <div>
+    <h1>Elegância que se sente</h1>
+    <p>Produtos em cetim criados para transformar conforto em luxo</p>
+    <a href="#produtos">Conheça os produtos</a>
+  </div>
+</header>
+
+<section id="valores">
+  <div class="titulo">
+    <h2>Nossos Valores</h2>
+  </div>
+  <div class="valores">
+    <div class="valor">
+      <h3>Qualidade Premium</h3>
+      <p>Cetim selecionado com rigor para garantir toque suave, brilho elegante e durabilidade.</p>
+    </div>
+    <div class="valor">
+      <h3>Conforto Absoluto</h3>
+      <p>Cada produto é pensado para proporcionar bem-estar e leveza no dia a dia.</p>
+    </div>
+    <div class="valor">
+      <h3>Sofisticação</h3>
+      <p>Design minimalista que valoriza beleza, simplicidade e requinte.</p>
+    </div>
+  </div>
+</section>
+
+<section id="produtos">
+  <div class="titulo">
+    <h2>Nossos Produtos</h2>
+  </div>
+  <div class="produtos">
+    <div class="produto">
+      <img src="https://images.unsplash.com/photo-1616628182506-4c6d3b2b6a15">
+      <div class="info">
+        <h3>Fronha de Cetim</h3>
+        <p>Ideal para cuidados com a pele e cabelos.</p>
+        <span>R$ 89,90</span>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="https://images.unsplash.com/photo-1623998021445-1c8d7d7e7d63">
+      <div class="info">
+        <h3>Lençol de Cetim</h3>
+        <p>Toque macio e sensação de hotel cinco estrelas.</p>
+        <span>R$ 249,90</span>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="https://images.unsplash.com/photo-1600185365483-26d7b6caa0f9">
+      <div class="info">
+        <h3>Máscara de Dormir</h3>
+        <p>Conforto e elegância para noites perfeitas.</p>
+        <span>R$ 59,90</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="titulo">
+    <h2>Sobre a Marca</h2>
+  </div>
+  <div class="sobre">
+    <p>A Cetim Sublime nasceu com o propósito de transformar momentos simples em experiências sofisticadas. Cada peça é desenvolvida com atenção aos detalhes, valorizando conforto, estética e bem-estar, criando uma conexão entre luxo e cotidiano.</p>
+    <img src="https://images.unsplash.com/photo-1544441893-675973e31985">
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Cetim Sublime — Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
